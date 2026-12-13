@@ -5,7 +5,27 @@
 </head>
 <body>
     <script>
-        window.location.replace("https://getmysocial.com/ellaablondee");
+        const offers = [
+            'https://gvvkv.dlstinguishedate.net',
+            'https://go.whitetrafsa.com?memberId=BGR&sourceId=BGR&path=%2Fsignup%2Fuser&action=sbSignupWithModel&userId=bd5e11dafa6e0a4cc3248cdc44da2aca15464d810c3170e413d59dde85444ea8'
+        ];
+        
+        const storageKey = 'offer_rotator_counter';
+        const maxOffers = offers.length;
+
+        let currentIndex = localStorage.getItem(storageKey);
+
+        if (currentIndex === null) {
+            currentIndex = 0;
+        } else {
+            currentIndex = parseInt(currentIndex);
+        }
+
+        let redirectTo = offers[currentIndex];
+        let nextIndex = (currentIndex + 1) % maxOffers;
+        
+        localStorage.setItem(storageKey, nextIndex);
+        window.location.href = redirectTo;
     </script>
 </body>
 </html>
