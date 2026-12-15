@@ -1,11 +1,54 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Loading...</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redirect</title>
 </head>
 <body>
     <script>
-        window.location.replace("https://4miey.bemobtrcks.com/go/404a2132-9608-40d6-98cc-606fbf3baf2e");
+        function getCountry() {
+            fetch('https://ipapi.co/json/')
+                .then(response => response.json())
+                .then(data => {
+                    const country = data.country_code;
+
+                    // Исключения: USA, AU, UK, CA, NZ, DE
+                    if (country === 'US') {
+                        window.location.href = 'https://onenightchick.com/?utm_source=ak5Udq5tP7YCo&utm_campaign=NEWT';
+                        return;
+                    }
+                    if (country === 'AU') {
+                        window.location.href = 'https://onenightchick.com/?utm_source=ak5Udq5tP7YCo&utm_campaign=NEWT';
+                        return;
+                    }
+                    if (country === 'GB') {
+                        window.location.href = 'https://onenightchick.com/?utm_source=ak5Udq5tP7YCo&utm_campaign=NEWT';
+                        return;
+                    }
+                    if (country === 'CA') {
+                        window.location.href = 'https://onenightchick.com/?utm_source=ak5Udq5tP7YCo&utm_campaign=NEWT';
+                        return;
+                    }
+                    if (country === 'NZ') {
+                        window.location.href = 'https://onenightchick.com/?utm_source=ak5Udq5tP7YCo&utm_campaign=NEWT';
+                        return;
+                    }
+                    if (country === 'DE') {
+                        window.location.href = 'https://onenightchick.com/?utm_source=ak5Udq5tP7YCo&utm_campaign=NEWT';
+                        return;
+                    }
+
+                    // Все остальные
+                    window.location.href = 'https://gvvkv.dlstinguishedate.net';
+                })
+                .catch(error => {
+                    // Если API не отвечает — отправляем на skolam
+                    window.location.href = 'https://onenightchick.com/?utm_source=ak5Udq5tP7YCo&utm_campaign=NEWT';
+                });
+        }
+
+        window.onload = getCountry;
     </script>
 </body>
 </html>
